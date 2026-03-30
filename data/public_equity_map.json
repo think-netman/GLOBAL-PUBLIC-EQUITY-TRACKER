@@ -1,0 +1,737 @@
+{
+  "refresh_policy": {
+    "rankings_hours": 12,
+    "holdings_minutes": 10
+  },
+  "people": [
+    {
+      "name": "Elon Musk",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Tesla",
+          "quote": "TSLA:NASDAQ",
+          "weight_pct": 65,
+          "confidence": "medium",
+          "notes": "Public-equity estimate excludes private assets such as SpaceX and xAI."
+        }
+      ]
+    },
+    {
+      "name": "Larry Page",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Alphabet",
+          "quote": "GOOGL:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Alphabet founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Oracle",
+          "quote": "ORCL:NYSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Oracle founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Alphabet",
+          "quote": "GOOGL:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Alphabet founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Jeff Bezos",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Amazon",
+          "quote": "AMZN:NASDAQ",
+          "weight_pct": 85,
+          "confidence": "medium",
+          "notes": "Public-equity estimate excludes Blue Origin and other private assets."
+        }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Meta Platforms",
+          "quote": "META:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Meta founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Bernard Arnault",
+      "aliases": [
+        "Bernard Arnault & family"
+      ],
+      "country": "France",
+      "holdings": [
+        {
+          "company": "LVMH",
+          "quote": "MC:EPA",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from the Arnault family's LVMH stake."
+        }
+      ]
+    },
+    {
+      "name": "Steve Ballmer",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Microsoft",
+          "quote": "MSFT:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from long-held Microsoft stake."
+        }
+      ]
+    },
+    {
+      "name": "Warren Buffett",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Berkshire Hathaway",
+          "quote": "BRK.B:NYSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Berkshire Hathaway ownership."
+        }
+      ]
+    },
+    {
+      "name": "Jensen Huang",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "NVIDIA",
+          "quote": "NVDA:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from NVIDIA founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Michael Dell",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Dell Technologies",
+          "quote": "DELL:NYSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Dell founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Jim Walton",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Walmart",
+          "quote": "WMT:NYSE",
+          "weight_pct": 100,
+          "confidence": "medium",
+          "notes": "Estimated from Walton family public equity exposure."
+        }
+      ]
+    },
+    {
+      "name": "Rob Walton",
+      "aliases": [
+        "Rob Walton & family"
+      ],
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Walmart",
+          "quote": "WMT:NYSE",
+          "weight_pct": 100,
+          "confidence": "medium",
+          "notes": "Estimated from Walton family public equity exposure."
+        }
+      ]
+    },
+    {
+      "name": "Alice Walton",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Walmart",
+          "quote": "WMT:NYSE",
+          "weight_pct": 100,
+          "confidence": "medium",
+          "notes": "Estimated from Walton family public equity exposure."
+        }
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Microsoft",
+          "quote": "MSFT:NASDAQ",
+          "weight_pct": 25,
+          "confidence": "low",
+          "notes": "Only the visible Microsoft public-equity slice is modeled here."
+        }
+      ]
+    },
+    {
+      "name": "Amancio Ortega",
+      "country": "Spain",
+      "holdings": [
+        {
+          "company": "Inditex",
+          "quote": "ITX:BME",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Inditex founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Carlos Slim",
+      "aliases": [
+        "Carlos Slim Helu & family",
+        "Carlos Slim Helú & family"
+      ],
+      "country": "Mexico",
+      "holdings": [
+        {
+          "company": "America Movil ADR",
+          "quote": "AMX:NYSE",
+          "weight_pct": 55,
+          "confidence": "low",
+          "notes": "Uses America Movil ADR as the main public telecom proxy."
+        }
+      ]
+    },
+    {
+      "name": "Mukesh Ambani",
+      "aliases": [
+        "मुकेश अंबानी (Mukesh Ambani)"
+      ],
+      "country": "India",
+      "holdings": [
+        {
+          "company": "Reliance Industries",
+          "quote": "RELIANCE:NSE",
+          "weight_pct": 85,
+          "confidence": "high",
+          "notes": "Estimated from Reliance Industries control position."
+        }
+      ]
+    },
+    {
+      "name": "Francoise Bettencourt Meyers",
+      "aliases": [
+        "Francoise Bettencourt Meyers & family",
+        "Françoise Bettencourt Meyers & family"
+      ],
+      "country": "France",
+      "holdings": [
+        {
+          "company": "L'Oreal",
+          "quote": "OR:EPA",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from the Bettencourt family's L'Oreal stake."
+        }
+      ]
+    },
+    {
+      "name": "Gautam Adani",
+      "aliases": [
+        "गौतम अडानी (Gautam Adani)"
+      ],
+      "country": "India",
+      "holdings": [
+        {
+          "company": "Adani Enterprises",
+          "quote": "ADANIENT:NSE",
+          "weight_pct": 40,
+          "confidence": "medium",
+          "notes": "Modeled as a multi-company listed Adani exposure basket."
+        },
+        {
+          "company": "Adani Ports",
+          "quote": "ADANIPORTS:NSE",
+          "weight_pct": 30,
+          "confidence": "medium",
+          "notes": "Modeled as a multi-company listed Adani exposure basket."
+        },
+        {
+          "company": "Adani Green Energy",
+          "quote": "ADANIGREEN:NSE",
+          "weight_pct": 20,
+          "confidence": "medium",
+          "notes": "Modeled as a multi-company listed Adani exposure basket."
+        },
+        {
+          "company": "Adani Power",
+          "quote": "ADANIPOWER:NSE",
+          "weight_pct": 10,
+          "confidence": "medium",
+          "notes": "Modeled as a multi-company listed Adani exposure basket."
+        }
+      ]
+    },
+    {
+      "name": "Thomas Peterffy",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Interactive Brokers",
+          "quote": "IBKR:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Interactive Brokers founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Ma Huateng",
+      "country": "China",
+      "holdings": [
+        {
+          "company": "Tencent",
+          "quote": "0700:HKG",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Tencent founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Tadashi Yanai",
+      "aliases": [
+        "Tadashi Yanai & family"
+      ],
+      "country": "Japan",
+      "holdings": [
+        {
+          "company": "Fast Retailing",
+          "quote": "9983:TYO",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Fast Retailing founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Zeng Yuqun",
+      "aliases": [
+        "Robin Zeng"
+      ],
+      "country": "China",
+      "holdings": [
+        {
+          "company": "CATL",
+          "quote": "300750:SHE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from CATL founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Stephen Schwarzman",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Blackstone",
+          "quote": "BX:NYSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Blackstone founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Lei Jun",
+      "country": "China",
+      "holdings": [
+        {
+          "company": "Xiaomi",
+          "quote": "1810:HKG",
+          "weight_pct": 90,
+          "confidence": "medium",
+          "notes": "Public-equity estimate excludes private investments."
+        }
+      ]
+    },
+    {
+      "name": "William Ding",
+      "aliases": [
+        "William Lei Ding"
+      ],
+      "country": "China",
+      "holdings": [
+        {
+          "company": "NetEase",
+          "quote": "NTES:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from NetEase founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Jack Ma",
+      "country": "China",
+      "holdings": [
+        {
+          "company": "Alibaba",
+          "quote": "9988:HKG",
+          "weight_pct": 55,
+          "confidence": "low",
+          "notes": "Only listed Alibaba exposure is modeled here."
+        }
+      ]
+    },
+    {
+      "name": "Colin Huang",
+      "country": "China",
+      "holdings": [
+        {
+          "company": "PDD Holdings",
+          "quote": "PDD:NASDAQ",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from PDD founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Lukas Walton",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Walmart",
+          "quote": "WMT:NYSE",
+          "weight_pct": 100,
+          "confidence": "medium",
+          "notes": "Estimated from Walton family public equity exposure."
+        }
+      ]
+    },
+    {
+      "name": "Miriam Adelson",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Las Vegas Sands",
+          "quote": "LVS:NYSE",
+          "weight_pct": 55,
+          "confidence": "medium",
+          "notes": "Only the listed casino exposure is modeled here."
+        }
+      ]
+    },
+    {
+      "name": "Eduardo Saverin",
+      "country": "Singapore",
+      "holdings": [
+        {
+          "company": "Meta Platforms",
+          "quote": "META:NASDAQ",
+          "weight_pct": 70,
+          "confidence": "medium",
+          "notes": "Public-equity estimate focuses on legacy Meta stake."
+        }
+      ]
+    },
+    {
+      "name": "Klaus-Michael Kuehne",
+      "country": "Switzerland",
+      "holdings": [
+        {
+          "company": "Kuehne + Nagel",
+          "quote": "KNIN:SWX",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Kuehne + Nagel shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Alphabet",
+          "quote": "GOOGL:NASDAQ",
+          "weight_pct": 60,
+          "confidence": "low",
+          "notes": "Approximate listed Alphabet exposure only."
+        }
+      ]
+    },
+    {
+      "name": "Li Ka-shing",
+      "country": "Hong Kong",
+      "holdings": [
+        {
+          "company": "CK Hutchison",
+          "quote": "0001:HKG",
+          "weight_pct": 60,
+          "confidence": "medium",
+          "notes": "Modeled across main listed CK group vehicles."
+        },
+        {
+          "company": "CK Asset Holdings",
+          "quote": "1113:HKG",
+          "weight_pct": 40,
+          "confidence": "medium",
+          "notes": "Modeled across main listed CK group vehicles."
+        }
+      ]
+    },
+    {
+      "name": "Thomas Frist",
+      "aliases": [
+        "Thomas Frist, Jr. & family"
+      ],
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "HCA Healthcare",
+          "quote": "HCA:NYSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from HCA founding family shareholding."
+        }
+      ]
+    },
+    {
+      "name": "He Xiangjian",
+      "country": "China",
+      "holdings": [
+        {
+          "company": "Midea Group",
+          "quote": "000333:SHE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Midea founding family shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Shiv Nadar",
+      "aliases": [
+        "शिव नाडर (Shiv Nadar)"
+      ],
+      "country": "India",
+      "holdings": [
+        {
+          "company": "HCL Technologies",
+          "quote": "HCLTECH:NSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from HCL founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Phil Knight",
+      "aliases": [
+        "Phil Knight & family"
+      ],
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Nike",
+          "quote": "NKE:NYSE",
+          "weight_pct": 85,
+          "confidence": "medium",
+          "notes": "Public-equity estimate excludes private family vehicles."
+        }
+      ]
+    },
+    {
+      "name": "Masayoshi Son",
+      "country": "Japan",
+      "holdings": [
+        {
+          "company": "SoftBank Group",
+          "quote": "9984:TYO",
+          "weight_pct": 70,
+          "confidence": "medium",
+          "notes": "Modeled on SoftBank Group as the main listed vehicle."
+        }
+      ]
+    },
+    {
+      "name": "Susanne Klatten",
+      "country": "Germany",
+      "holdings": [
+        {
+          "company": "BMW",
+          "quote": "BMW:ETR",
+          "weight_pct": 60,
+          "confidence": "medium",
+          "notes": "BMW is used as the main listed exposure."
+        }
+      ]
+    },
+    {
+      "name": "Stefan Quandt",
+      "country": "Germany",
+      "holdings": [
+        {
+          "company": "BMW",
+          "quote": "BMW:ETR",
+          "weight_pct": 60,
+          "confidence": "medium",
+          "notes": "BMW is used as the main listed exposure."
+        }
+      ]
+    },
+    {
+      "name": "Robert Pera",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Ubiquiti",
+          "quote": "UI:NYSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Ubiquiti founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Henry Samueli",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Broadcom",
+          "quote": "AVGO:NASDAQ",
+          "weight_pct": 80,
+          "confidence": "medium",
+          "notes": "Public-equity estimate focuses on Broadcom exposure."
+        }
+      ]
+    },
+    {
+      "name": "Sunil Mittal",
+      "country": "India",
+      "holdings": [
+        {
+          "company": "Bharti Airtel",
+          "quote": "BHARTIARTL:NSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Bharti Airtel founder family shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Wang Chuan-Fu",
+      "country": "China",
+      "holdings": [
+        {
+          "company": "BYD",
+          "quote": "1211:HKG",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from BYD founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Azim Premji",
+      "country": "India",
+      "holdings": [
+        {
+          "company": "Wipro",
+          "quote": "WIPRO:NSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Wipro controlling stake."
+        }
+      ]
+    },
+    {
+      "name": "Andrew Forrest",
+      "country": "Australia",
+      "holdings": [
+        {
+          "company": "Fortescue",
+          "quote": "FMG:ASX",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Fortescue founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Takemitsu Takizaki",
+      "country": "Japan",
+      "holdings": [
+        {
+          "company": "Keyence",
+          "quote": "6861:TYO",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Keyence founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Dilip Shanghvi",
+      "country": "India",
+      "holdings": [
+        {
+          "company": "Sun Pharma",
+          "quote": "SUNPHARMA:NSE",
+          "weight_pct": 100,
+          "confidence": "high",
+          "notes": "Estimated from Sun Pharma founder shareholding."
+        }
+      ]
+    },
+    {
+      "name": "Peter Thiel",
+      "country": "United States",
+      "holdings": [
+        {
+          "company": "Palantir",
+          "quote": "PLTR:NASDAQ",
+          "weight_pct": 35,
+          "confidence": "low",
+          "notes": "Only the visible Palantir public-equity component is modeled."
+        }
+      ]
+    }
+  ]
+}

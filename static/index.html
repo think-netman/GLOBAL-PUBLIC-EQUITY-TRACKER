@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全球富豪公开持仓实时排名</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="aurora aurora-a"></div>
+  <div class="aurora aurora-b"></div>
+
+  <div class="page-shell">
+    <header class="hero-panel">
+      <div class="hero-copy">
+        <p class="eyebrow">GLOBAL BILLIONAIRE PUBLIC HOLDINGS RANKING</p>
+        <h1>全球富豪公开持仓实时排名</h1>
+        <p class="hero-text">
+          只展示已经建立公开持仓映射的人物。点击任意人物，可以查看更具体的股票、细分行业、项目方向与实时估算市值。
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button id="refreshHoldingsBtn">刷新行情</button>
+        <button id="refreshAllBtn" class="ghost">全量刷新</button>
+      </div>
+    </header>
+
+    <section class="summary-grid" id="summaryCards"></section>
+
+    <section class="ticker-panel">
+      <div class="panel-title-row">
+        <div>
+          <p class="section-kicker">LIVE MAP</p>
+          <h2>当前最重仓的公开持仓</h2>
+        </div>
+        <span id="coverageBadge" class="status-pill">加载中</span>
+      </div>
+      <div id="topHoldingsStrip" class="top-holdings-strip"></div>
+    </section>
+
+    <section class="toolbar">
+      <input id="searchInput" type="search" placeholder="搜索人物、公司、细分方向、国家">
+      <div id="refreshStatus" class="refresh-status"></div>
+    </section>
+
+    <main class="main-grid">
+      <section class="panel">
+        <div class="panel-title-row">
+          <div>
+            <p class="section-kicker">TRACKED PEOPLE</p>
+            <h2>已映射人物列表</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="peopleTable">
+            <thead>
+              <tr>
+                <th>排名</th>
+                <th>人物</th>
+                <th>净资产</th>
+                <th>投资焦点</th>
+                <th>持仓条目</th>
+                <th>估算市值</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="panel detail-panel">
+        <div class="panel-title-row">
+          <div>
+            <p class="section-kicker">DETAIL</p>
+            <h2>人物详情</h2>
+          </div>
+          <span id="detailHint" class="status-pill muted">点击左侧人物查看</span>
+        </div>
+        <div id="detailBody" class="detail-body empty">
+          选择一位人物后，这里会显示更具体的公开持仓、细分行业、主题方向和项目列表。
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
